@@ -98,7 +98,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="/Aniket-Sadaphale-Frontend-Developer.pdf"
+            href="/Aniket-Sadaphale-Senior-Frontend-Developer.pdf"
             className="hero-btn primary"
           >
             <Download size={18} />
